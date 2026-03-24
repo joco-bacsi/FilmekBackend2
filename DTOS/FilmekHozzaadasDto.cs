@@ -6,9 +6,9 @@ public record class FilmekHozzaadasDto(
     [Required] string Rendezo, 
     [Required] string Cim, 
     [Required] string Mufaj, 
-    DateTime Hossz, 
+    TimeOnly Hossz, 
     [Required] string Nyelv, 
-    DateTime MegjelenesiDatum,
+    DateOnly MegjelenesiDatum,
     double ImDbErtekeles, 
     double SajatErtekeles
     );

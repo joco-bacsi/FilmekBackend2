@@ -11,8 +11,8 @@ public static class FilmekEndpoints
     const string GetFilm = "GetFilm"; 
     public static RouteGroupBuilder MapFilmekEndpoints(this WebApplication app)
     {
-        //Get /games
-        var group = app.MapGroup("games").WithParameterValidation();
+        //Get /filmek
+        var group = app.MapGroup("filmek").WithParameterValidation();
 
         group.MapGet("/", async (filmkatalogusContext dbContext) =>
          await dbContext.Filmek
@@ -25,8 +25,8 @@ public static class FilmekEndpoints
             Filmek? film = await dbContext.Filmek.FindAsync(id);
 
             return film is null ? Results.NotFound() : Results.Ok(film.ToFilmekDetailsDto);
-        });
-
+        }).WithName(GetFilm);
+        
         //Post /games
         group.MapPost("/", async (FilmekHozzaadasDto newFilm, filmkatalogusContext dbContext) =>
         {

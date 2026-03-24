@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "Z:\\FilmekBackend\\GameStore.csproj": {}
+    "Z:\\FilmekBackend2\\GameStore.csproj": {}
   },
   "projects": {
-    "Z:\\FilmekBackend\\GameStore.csproj": {
+    "Z:\\FilmekBackend2\\GameStore.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "Z:\\FilmekBackend\\GameStore.csproj",
+        "projectUniqueName": "Z:\\FilmekBackend2\\GameStore.csproj",
         "projectName": "GameStore",
-        "projectPath": "Z:\\FilmekBackend\\GameStore.csproj",
+        "projectPath": "Z:\\FilmekBackend2\\GameStore.csproj",
         "packagesPath": "C:\\Users\\bjozsef06\\.nuget\\packages\\",
-        "outputPath": "Z:\\FilmekBackend\\obj\\",
+        "outputPath": "Z:\\FilmekBackend2\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -53,10 +53,6 @@
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
-              "target": "Package",
-              "version": "[9.0.11, )"
-            },
-            "Microsoft.EntityFrameworkCore.Sqlite": {
               "target": "Package",
               "version": "[9.0.11, )"
             },

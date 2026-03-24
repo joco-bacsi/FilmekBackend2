@@ -5,9 +5,9 @@ public record class FilmekUpdateDto(
     string Rendezo, 
     string Cim, 
      string Mufaj, 
-    DateTime Hossz, 
+    TimeOnly Hossz, 
      string Nyelv, 
-    DateTime MegjelenesiDatum,
+    DateOnly MegjelenesiDatum,
     double ImDbErtekeles, 
     double SajatErtekeles
 );
